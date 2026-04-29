@@ -120,7 +120,7 @@ language-tags = { version = "0.3.2" }
 matrix-sdk-base.workspace = true
 matrix-sdk-common.workspace = true
 matrix-sdk-ffi-macros = { workspace = true, optional = true }
-matrix-sdk-indexeddb = { workspace = true, optional = true }
+matrix-sdk-indexeddb = { workspace = true, optional = true, default-features = false }
 matrix-sdk-search = { workspace = true, optional = true }
 matrix-sdk-sqlite = { workspace = true, optional = true }
 matrix-sdk-test = { workspace = true, optional = true }
